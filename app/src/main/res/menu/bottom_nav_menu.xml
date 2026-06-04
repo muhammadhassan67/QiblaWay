@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/qiblaFragment"
+        android:icon="@drawable/ic_kaaba"
+        android:title="Qibla" />
+
+    <item
+        android:id="@+id/prayerTimesFragment"
+        android:icon="@drawable/ic_prayer"
+        android:title="Prayer" />
+
+    <item
+        android:id="@+id/tasbeehFragment"
+        android:icon="@drawable/ic_tasbeeh"
+        android:title="Tasbeeh" />
+
+    <item
+        android:id="@+id/islamicFragment"
+        android:icon="@drawable/ic_islamic"
+        android:title="Islamic" />
+
+</menu>

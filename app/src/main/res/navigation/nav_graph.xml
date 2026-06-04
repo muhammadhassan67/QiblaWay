@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/qiblaFragment">
+
+    <fragment
+        android:id="@+id/qiblaFragment"
+        android:name="com.qiblaapp.qiblaway.QiblaFragment"
+        android:label="Qibla" />
+
+    <fragment
+        android:id="@+id/prayerTimesFragment"
+        android:name="com.qiblaapp.qiblaway.PrayerTimesFragment"
+        android:label="Prayer Times" />
+
+    <fragment
+        android:id="@+id/tasbeehFragment"
+        android:name="com.qiblaapp.qiblaway.TasbeehFragment"
+        android:label="Tasbeeh" />
+
+    <fragment
+        android:id="@+id/islamicFragment"
+        android:name="com.qiblaapp.qiblaway.IslamicFragment"
+        android:label="Islamic" />
+
+</navigation>

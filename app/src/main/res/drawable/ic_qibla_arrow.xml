@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#EEF6FF"
+        android:pathData="M60,5 A55,55 0 1,1 59.99,5 Z" />
+
+    <!-- Circle border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1A3A6B"
+        android:strokeWidth="3"
+        android:pathData="M60,5 A55,55 0 1,1 59.99,5 Z" />
+
+    <!-- Arrow up (gold - points to Qibla) -->
+    <path
+        android:fillColor="#C4A052"
+        android:pathData="M60,15 L70,50 L60,44 L50,50 Z" />
+
+    <!-- Arrow body -->
+    <path
+        android:fillColor="#C4A052"
+        android:pathData="M56,44 L56,75 L64,75 L64,44 Z" />
+
+    <!-- Arrow down (blue - opposite) -->
+    <path
+        android:fillColor="#1A3A6B"
+        android:pathData="M60,105 L70,70 L60,76 L50,70 Z" />
+
+    <!-- Center circle -->
+    <path
+        android:fillColor="#1A3A6B"
+        android:pathData="M60,54 A8,8 0 1,1 59.99,54 Z" />
+
+    <path
+        android:fillColor="#C4A052"
+        android:pathData="M60,57 A5,5 0 1,1 59.99,57 Z" />
+
+    <!-- Kaaba label at top -->
+    <path
+        android:fillColor="#C4A052"
+        android:pathData="M52,10 L68,10 L68,14 L52,14 Z" />
+
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="navy_blue">#1A3A6B</color>
+    <color name="light_blue">#4A90D9</color>
+    <color name="sky_blue">#E8F4FD</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Accent -->
+    <color name="islamic_gold">#C4A052</color>
+    <color name="islamic_gold_light">#F0D080</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A3A6B</color>
+    <color name="text_secondary">#4A90D9</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#8899AA</color>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#FFFFFF</color>
+    <color name="bg_card">#F0F8FF</color>
+    <color name="bg_dark">#1A3A6B</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_selected">#1A3A6B</color>
+    <color name="nav_unselected">#8899AA</color>
+
+    <!-- Status Colors -->
+    <color name="prayer_active">#27AE60</color>
+    <color name="prayer_inactive">#BDC3C7</color>
+
+    <!-- Compass Colors -->
+    <color name="compass_ring">#1A3A6B</color>
+    <color name="compass_needle_north">#E74C3C</color>
+    <color name="compass_needle_south">#FFFFFF</color>
+    <color name="compass_kaaba">#C4A052</color>
+</resources>

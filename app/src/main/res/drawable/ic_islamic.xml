@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Star shape -->
+    <path
+        android:fillColor="#1A3A6B"
+        android:pathData="M12,2 L13.5,8.5 L20,7 L15.5,12 L20,17 L13.5,15.5 L12,22 L10.5,15.5 L4,17 L8.5,12 L4,7 L10.5,8.5 Z"/>
+
+    <!-- Center circle -->
+    <path
+        android:fillColor="#C4A052"
+        android:pathData="M12,10 A2,2 0 1,1 11.99,10 Z"/>
+
+</vector>
